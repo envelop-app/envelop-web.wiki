@@ -24,7 +24,7 @@
 ## Doc file
 
 * **Path:** `/DOC_SHORT_HASH`
-* **Encrypted:** false
+* **Encrypted:** no
 
 ```
 {
@@ -38,3 +38,9 @@
 
 **Notes**
   * Doc object json format is the same as the individual docs inside the index file
+
+## Raw file
+
+* **Path:** `DOC_LONG_HASH/file`
+* **Encrypted:** no
+* `Content-Type` should always be `application/octet-stream`
