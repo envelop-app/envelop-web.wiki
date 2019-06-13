@@ -1,0 +1,40 @@
+## Index file
+
+* **Path:** `/index`
+* **Encrypted:** yes
+
+```
+[
+  {
+    "id": "DOC_SHORT_HASH",
+    "url": "DOC_LONG_HASH/file.ext",
+    "size": 1234567890,
+    "content_type: "png",
+    "created_at": "2008-03-01T13:00:00Z"
+  },
+  ...
+]
+```
+
+**Notes**
+  * `content_type` is optional
+  * `DOC_SHORT_HASH` is 6 characters long and contains only [A-Za-z0-9]
+  * `DOC_LONG_HASH` is 14 characters long and contains only [A-Za-z0-9]
+
+## Doc file
+
+* **Path:** `/DOC_SHORT_HASH`
+* **Encrypted:** false
+
+```
+{
+  "id": "DOC_SHORT_HASH",
+  "url": "DOC_LONG_HASH/file",
+  "size": 1234567890,
+  "content_type: "png",
+  "created_at": "2008-03-01T13:00:00Z"
+}
+```
+
+**Notes**
+  * Doc object json format is the same as the individual docs inside the index file
