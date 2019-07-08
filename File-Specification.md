@@ -21,7 +21,7 @@
 **Notes**
   * `content_type` is optional
   * `DOC_SHORT_HASH` is 6 characters long and contains only [A-Za-z0-9]
-  * `DOC_LONG_HASH` is 14 characters long and contains only [A-Za-z0-9]
+  * `DOC_LONG_HASH` is 24 characters long and contains only [A-Za-z0-9]
 
 ## Doc file
 
