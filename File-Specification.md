@@ -11,7 +11,10 @@
       "url": "DOC_LONG_HASH/file.ext",
       "size": 1234567890,
       "content_type: "png",
-      "created_at": "2008-03-01T13:00:00Z"
+      "created_at": "2008-03-01T13:00:00Z",
+      "uploaded": true,
+      "deleted": false,
+      "num_parts": 3
     },
     ...
   ]
@@ -34,7 +37,10 @@
   "url": "DOC_LONG_HASH/file",
   "size": 1234567890,
   "content_type: "png",
-  "created_at": "2008-03-01T13:00:00Z"
+  "created_at": "2008-03-01T13:00:00Z",
+  "uploaded": true,
+  "deleted": false,
+  "num_parts": 3
 }
 ```
 
