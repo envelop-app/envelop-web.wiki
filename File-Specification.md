@@ -49,6 +49,8 @@
 
 ## Raw file
 
-* **Path:** `DOC_LONG_HASH/file`
+* **Path:** 
+  - If file size smaller than the part size: `DOC_LONG_HASH/file`
+  - If file size bigger than the part size, each part: `DOC_LONG_HASH/file.partN`
 * **Encrypted:** no
 * `Content-Type` should always be `application/octet-stream`
